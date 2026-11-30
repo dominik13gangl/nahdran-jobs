@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-29T13:23:59.517Z",
+  "generatedAt": "2026-11-30T15:27:24.162Z",
   "origin": "St. Stefan im Rosental",
-  "sourceCount": 26,
-  "sourceProviderCount": 9,
+  "sourceCount": 25,
+  "sourceProviderCount": 8,
   "sourceJobProviderCount": 5,
   "sourceProviders": [
     "GO GNAS",
@@ -11,19 +11,18 @@
     "XING Jobs",
     "jobs.at",
     "karriere.at",
-    "meinjob-suedoststeiermark.at",
     "steirerjobs.at",
     "willhaben.at"
   ],
   "stats": {
-    "raw": 240,
-    "unique": 190,
+    "raw": 189,
+    "unique": 142,
     "recommended": 8,
-    "review": 124,
-    "excluded": 79,
-    "successfulSearches": 26,
+    "review": 125,
+    "excluded": 45,
+    "successfulSearches": 25,
     "totalSearches": 26,
-    "providerCount": 9,
+    "providerCount": 8,
     "providersWithJobs": 5
   },
   "sourceStats": [
@@ -33,8 +32,8 @@
       "provider": "karriere.at",
       "kind": "discovery",
       "status": "ok",
-      "found": 12,
-      "checkedAt": "2026-11-29T13:23:59.517Z"
+      "found": 11,
+      "checkedAt": "2026-11-30T15:27:24.162Z"
     },
     {
       "id": "karriere-parttime-feldbach",
@@ -42,8 +41,8 @@
       "provider": "karriere.at",
       "kind": "discovery",
       "status": "ok",
-      "found": 10,
-      "checkedAt": "2026-11-29T13:23:59.517Z"
+      "found": 9,
+      "checkedAt": "2026-11-30T15:27:24.162Z"
     },
     {
       "id": "karriere-sales-feldbach",
@@ -52,7 +51,7 @@
       "kind": "discovery",
       "status": "ok",
       "found": 11,
-      "checkedAt": "2026-11-29T13:23:59.517Z"
+      "checkedAt": "2026-11-30T15:27:24.162Z"
     },
     {
       "id": "karriere-marginal-feldbach",
@@ -61,7 +60,7 @@
       "kind": "discovery",
       "status": "ok",
       "found": 0,
-      "checkedAt": "2026-11-29T13:23:59.517Z"
+      "checkedAt": "2026-11-30T15:27:24.162Z"
     },
     {
       "id": "karriere-secretary-feldbach",
@@ -69,8 +68,8 @@
       "provider": "karriere.at",
       "kind": "discovery",
       "status": "ok",
-      "found": 12,
-      "checkedAt": "2026-11-29T13:23:59.517Z"
+      "found": 11,
+      "checkedAt": "2026-11-30T15:27:24.162Z"
     },
     {
       "id": "karriere-hospitality-feldbach",
@@ -78,8 +77,8 @@
       "provider": "karriere.at",
       "kind": "discovery",
       "status": "ok",
-      "found": 10,
-      "checkedAt": "2026-11-29T13:23:59.517Z"
+      "found": 11,
+      "checkedAt": "2026-11-30T15:27:24.162Z"
     },
     {
       "id": "karriere-bipa-muehldorf",
@@ -88,7 +87,7 @@
       "kind": "monitor",
       "status": "ok",
       "found": 0,
-      "checkedAt": "2026-11-29T13:23:59.517Z"
+      "checkedAt": "2026-11-30T15:27:24.162Z"
     },
     {
       "id": "willhaben-parttime-region",
@@ -97,7 +96,7 @@
       "kind": "discovery",
       "status": "ok",
       "found": 2,
-      "checkedAt": "2026-11-29T13:23:59.517Z"
+      "checkedAt": "2026-11-30T15:27:24.162Z"
     },
     {
       "id": "willhaben-hospitality-region",
@@ -106,7 +105,7 @@
       "kind": "discovery",
       "status": "ok",
       "found": 5,
-      "checkedAt": "2026-11-29T13:23:59.517Z"
+      "checkedAt": "2026-11-30T15:27:24.162Z"
     },
     {
       "id": "willhaben-region-1",
@@ -115,7 +114,7 @@
       "kind": "discovery",
       "status": "ok",
       "found": 31,
-      "checkedAt": "2026-11-29T13:23:59.517Z"
+      "checkedAt": "2026-11-30T15:27:24.162Z"
     },
     {
       "id": "willhaben-region-2",
@@ -124,7 +123,7 @@
       "kind": "discovery",
       "status": "ok",
       "found": 31,
-      "checkedAt": "2026-11-29T13:23:59.517Z"
+      "checkedAt": "2026-11-30T15:27:24.162Z"
     },
     {
       "id": "willhaben-region-3",
@@ -133,7 +132,7 @@
       "kind": "discovery",
       "status": "ok",
       "found": 31,
-      "checkedAt": "2026-11-29T13:23:59.517Z"
+      "checkedAt": "2026-11-30T15:27:24.162Z"
     },
     {
       "id": "willhaben-region-4",
@@ -141,17 +140,18 @@
       "provider": "willhaben.at",
       "kind": "discovery",
       "status": "ok",
-      "found": 19,
-      "checkedAt": "2026-11-29T13:23:59.517Z"
+      "found": 17,
+      "checkedAt": "2026-11-30T15:27:24.162Z"
     },
     {
       "id": "meinjob-regional-feed",
       "name": "MeinJob Südoststeiermark – Regionalfeed",
       "provider": "meinjob-suedoststeiermark.at",
       "kind": "discovery",
-      "status": "ok",
-      "found": 47,
-      "checkedAt": "2026-11-29T13:23:59.517Z"
+      "status": "failed",
+      "found": 0,
+      "checkedAt": "2026-11-30T15:27:24.162Z",
+      "note": "MeinJob Feed HTTP 403"
     },
     {
       "id": "steirerjobs-parttime-region-1",
@@ -160,7 +160,7 @@
       "kind": "discovery",
       "status": "ok",
       "found": 0,
-      "checkedAt": "2026-11-29T13:23:59.517Z"
+      "checkedAt": "2026-11-30T15:27:24.162Z"
     },
     {
       "id": "steirerjobs-parttime-region-2",
@@ -169,7 +169,7 @@
       "kind": "discovery",
       "status": "ok",
       "found": 0,
-      "checkedAt": "2026-11-29T13:23:59.517Z"
+      "checkedAt": "2026-11-30T15:27:24.162Z"
     },
     {
       "id": "steirerjobs-office-region-1",
@@ -178,7 +178,7 @@
       "kind": "discovery",
       "status": "ok",
       "found": 0,
-      "checkedAt": "2026-11-29T13:23:59.517Z"
+      "checkedAt": "2026-11-30T15:27:24.162Z"
     },
     {
       "id": "steirerjobs-office-region-2",
@@ -187,7 +187,7 @@
       "kind": "discovery",
       "status": "ok",
       "found": 0,
-      "checkedAt": "2026-11-29T13:23:59.517Z"
+      "checkedAt": "2026-11-30T15:27:24.162Z"
     },
     {
       "id": "go-gnas-jobs",
@@ -196,7 +196,7 @@
       "kind": "discovery",
       "status": "ok",
       "found": 18,
-      "checkedAt": "2026-11-29T13:23:59.517Z"
+      "checkedAt": "2026-11-30T15:27:24.162Z"
     },
     {
       "id": "jobs-at-parttime-feldbach",
@@ -205,7 +205,7 @@
       "kind": "discovery",
       "status": "ok",
       "found": 1,
-      "checkedAt": "2026-11-29T13:23:59.517Z"
+      "checkedAt": "2026-11-30T15:27:24.162Z"
     },
     {
       "id": "jobs-at-region-feldbach",
@@ -214,7 +214,7 @@
       "kind": "discovery",
       "status": "ok",
       "found": 0,
-      "checkedAt": "2026-11-29T13:23:59.517Z"
+      "checkedAt": "2026-11-30T15:27:24.162Z"
     },
     {
       "id": "municipality-st-stefan",
@@ -223,7 +223,7 @@
       "kind": "monitor",
       "status": "ok",
       "found": 0,
-      "checkedAt": "2026-11-29T13:23:59.517Z"
+      "checkedAt": "2026-11-30T15:27:24.162Z"
     },
     {
       "id": "legenstein-overview",
@@ -232,7 +232,7 @@
       "kind": "discovery",
       "status": "ok",
       "found": 0,
-      "checkedAt": "2026-11-29T13:23:59.517Z"
+      "checkedAt": "2026-11-30T15:27:24.162Z"
     },
     {
       "id": "legenstein-housekeeping",
@@ -241,7 +241,7 @@
       "kind": "monitor",
       "status": "ok",
       "found": 0,
-      "checkedAt": "2026-11-29T13:23:59.517Z"
+      "checkedAt": "2026-11-30T15:27:24.162Z"
     },
     {
       "id": "legenstein-reception",
@@ -250,7 +250,7 @@
       "kind": "monitor",
       "status": "ok",
       "found": 0,
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "note": "HTTP 404"
     },
     {
@@ -260,7 +260,7 @@
       "kind": "monitor",
       "status": "ok",
       "found": 0,
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "note": "HTTP 410"
     }
   ],
@@ -308,7 +308,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
       "sourceJobId": "13293968",
       "postedAt": "2026-11-19",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 77,
       "matchTier": "review",
@@ -487,13 +487,13 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
       "sourceJobId": "13290306",
       "postedAt": "2026-11-23",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 75,
       "matchTier": "top",
       "id": "a71e9d335e89ee",
       "sourceId": "willhaben-region-3",
-      "expiresAt": "2027-01-29",
+      "expiresAt": "2027-01-30",
       "missingChecks": 0
     },
     {
@@ -545,13 +545,13 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
       "sourceJobId": "13290285",
       "postedAt": "2026-11-23",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 75,
       "matchTier": "top",
       "id": "030195795dd2c3",
       "sourceId": "willhaben-region-3",
-      "expiresAt": "2027-01-29",
+      "expiresAt": "2027-01-30",
       "missingChecks": 0
     },
     {
@@ -568,7 +568,7 @@
       "morningFriendly": false,
       "weekendRequired": false,
       "salary": "ab € 2 117 brutto/Monat",
-      "description": "Tankstellenmitarbeiter (m/w/d) Teilzeit Turmöl GmbH Feldbach, Spittal an der Drau, Sattledt Tankstellenmitarbeiter (m/w/d) Teilzeit Bischofshofen, Linz, Pasching, Gmunden, Feldbach Teilzeit € 2117 pro Monat Turmöl Tankstellen WAS DICH ERWARTET Als Mitarbeiter:in an unseren TURMÖL-Tankstellen begleitest du unsere Kundinnen und Kunden während des gesamten Besuchs – von der Begrüßung bis zum Abschied. Zu deinen Aufgaben gehören: * Bedienung unserer Kassensysteme und Abwicklung von Zahlungen * Freundliche Kundenbetreuung und Unterstützung bei individuellen Services (z. B. Postdienstleistungen, Lieferdienste wie Foodora oder Lieferando) * Betreuung unserer Selbstbedienungsbereiche, wie z. B. Kaffeeautomaten * Auffüllen des Shop-Sortiments: Backwaren, Bistro, Tabakwaren und „Coffee to go“ * Zubereitung ausgewählter Snacks und gastronomischer Angebote (nur an ausgewählten Standorten) * Sicherstellung von Sauberkeit und Ordnung in der Tankstelle sowie auf dem gesamten Gelände WOMIT DU BEGEISTERST * Freude am Umgang mit Kundinnen und Kunden * Freundliches Auftreten * Zuverlässigkeit, Verantwortungsbewusstsein und Teamfähigkeit * Bereitschaft zur Arbeit im Schichtdienst * Deutschkenntnisse der Tätigkeit entsprechend UNSERE GEMEINSAMEN PERSPEKTIVEN * Abwechslungsreich: Kassiertätigkeiten, Regalpflege, Warenannahme und mehr * Flexible Arbeitszeiten: geringfügige Beschäftigung, Teilzeit oder Vollzeit – ideal für Wiedereinsteiger:innen * Sicherer Arbeitsplatz: Stabilität in einem krisensicheren Unternehmen * Weiterentwicklung: Trainee-Programm bis zur Stationsleitung * Attraktive Benefits: Vergünstigtes Tanken & Autowäsche, „Corporate Benefits“-Mitgliedschaft * Eigenes Verkaufstalent entfalten: Kommunikation und Kundenerlebnis täglich einsetzen Dein Bruttomonatsgehalt beträgt € 2.117 (Vollzeit) gemäß Kollektivvertrag für Tankstellenunternehmen, zuzüglich möglicher Zulagen. Je nach Erfahrung und Qualifikation freuen wir uns, eine Überzahlung anbieten zu können. Für einen schnellen Bewerbungsprozess unterstützt uns unser Recruiting-Partner HireMeta. Die Anstellung erfolgt direkt bei uns. Wir freuen uns auf Ihre Bewerbung JETZT BEWERBEN",
+      "description": "Tankstellenmitarbeiter (m/w/d) Teilzeit Turmöl GmbH Feldbach, Spittal an der Drau, Sattledt Tankstellenmitarbeiter (m/w/d) Teilzeit Pasching, Gmunden Teilzeit € 2117 pro Monat Turmöl Tankstellen WAS DICH ERWARTET Als Mitarbeiter:in an unseren TURMÖL-Tankstellen begleitest du unsere Kundinnen und Kunden während des gesamten Besuchs – von der Begrüßung bis zum Abschied. Zu deinen Aufgaben gehören: * Bedienung unserer Kassensysteme und Abwicklung von Zahlungen * Freundliche Kundenbetreuung und Unterstützung bei individuellen Services (z. B. Postdienstleistungen, Lieferdienste wie Foodora oder Lieferando) * Betreuung unserer Selbstbedienungsbereiche, wie z. B. Kaffeeautomaten * Auffüllen des Shop-Sortiments: Backwaren, Bistro, Tabakwaren und „Coffee to go“ * Zubereitung ausgewählter Snacks und gastronomischer Angebote (nur an ausgewählten Standorten) * Sicherstellung von Sauberkeit und Ordnung in der Tankstelle sowie auf dem gesamten Gelände WOMIT DU BEGEISTERST * Freude am Umgang mit Kundinnen und Kunden * Freundliches Auftreten * Zuverlässigkeit, Verantwortungsbewusstsein und Teamfähigkeit * Bereitschaft zur Arbeit im Schichtdienst * Deutschkenntnisse der Tätigkeit entsprechend UNSERE GEMEINSAMEN PERSPEKTIVEN * Abwechslungsreich: Kassiertätigkeiten, Regalpflege, Warenannahme und mehr * Flexible Arbeitszeiten: geringfügige Beschäftigung, Teilzeit oder Vollzeit – ideal für Wiedereinsteiger:innen * Sicherer Arbeitsplatz: Stabilität in einem krisensicheren Unternehmen * Weiterentwicklung: Trainee-Programm bis zur Stationsleitung * Attraktive Benefits: Vergünstigtes Tanken & Autowäsche, „Corporate Benefits“-Mitgliedschaft * Eigenes Verkaufstalent entfalten: Kommunikation und Kundenerlebnis täglich einsetzen Dein Bruttomonatsgehalt beträgt € 2.117 (Vollzeit) gemäß Kollektivvertrag für Tankstellenunternehmen, zuzüglich möglicher Zulagen. Je nach Erfahrung und Qualifikation freuen wir uns, eine Überzahlung anbieten zu können. Für einen schnellen Bewerbungsprozess unterstützt uns unser Recruiting-Partner HireMeta. Die Anstellung erfolgt direkt bei uns. Wir freuen uns auf Ihre Bewerbung JETZT BEWERBEN",
       "fitReasons": [
         "Kurze Fahrt von ungefähr 18 Minuten",
         "Teilzeit ist ausgeschrieben"
@@ -597,13 +597,13 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
       "sourceJobId": "13226880",
       "postedAt": "2026-11-26",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 72,
       "matchTier": "top",
       "id": "2aa4be241318c9",
       "missingChecks": 0,
-      "expiresAt": "2027-01-29",
+      "expiresAt": "2027-01-30",
       "sourceId": "willhaben-region-2"
     },
     {
@@ -654,13 +654,13 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
       "sourceJobId": "13280845",
       "postedAt": "2026-11-27",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 72,
       "matchTier": "review",
       "id": "0a26405ff0cab8",
       "sourceId": "willhaben-region-1",
-      "expiresAt": "2027-01-29",
+      "expiresAt": "2027-01-30",
       "missingChecks": 0
     },
     {
@@ -705,13 +705,13 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
       "sourceJobId": "13280412",
       "postedAt": "2026-11-27",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 72,
       "matchTier": "review",
       "id": "1093289946b849",
       "sourceId": "willhaben-region-1",
-      "expiresAt": "2027-01-29",
+      "expiresAt": "2027-01-30",
       "missingChecks": 0
     },
     {
@@ -759,7 +759,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
       "sourceJobId": "13289021",
       "postedAt": "2026-11-05",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 72,
       "matchTier": "review",
@@ -808,7 +808,7 @@
       "applyUrl": "https://rewe-group.jobs/de/jobs/application/02100-92-8-17-8330-T?referer=karriere.at",
       "provider": "karriere.at",
       "discoveryUrl": "https://www.karriere.at/jobs/gastronomie/feldbach",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 72,
       "matchTier": "review",
@@ -865,13 +865,13 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
       "sourceJobId": "13296413",
       "postedAt": "2026-11-26",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 72,
       "matchTier": "review",
       "id": "cef27473d84c14",
       "sourceId": "willhaben-region-1",
-      "expiresAt": "2027-01-29",
+      "expiresAt": "2027-01-30",
       "missingChecks": 0
     },
     {
@@ -911,13 +911,13 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
       "sourceJobId": "13290078",
       "postedAt": "2026-11-23",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 70,
       "matchTier": "top",
       "id": "2a2d039264ab12",
       "sourceId": "willhaben-region-3",
-      "expiresAt": "2027-01-29",
+      "expiresAt": "2027-01-30",
       "missingChecks": 0
     },
     {
@@ -962,13 +962,13 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
       "sourceJobId": "13274664",
       "postedAt": "2026-11-26",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 66,
       "matchTier": "review",
       "id": "c4b3bc02c96795",
       "sourceId": "willhaben-region-2",
-      "expiresAt": "2027-01-29",
+      "expiresAt": "2027-01-30",
       "missingChecks": 0
     },
     {
@@ -1050,21 +1050,21 @@
       "tasks": [
         "Mitarbeiter:in ab sofort"
       ],
-      "source": "willhaben – Südoststeiermark Seite 4",
+      "source": "willhaben – Südoststeiermark Seite 1",
       "sourceUrl": "https://www.willhaben.at/jobs/job/mitarbeiter-in-verkauf/13292474",
       "applyUrl": "https://www.willhaben.at/jobs/job/mitarbeiter-in-verkauf/13292474",
       "provider": "willhaben.at",
-      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=4",
-      "postedAt": "2026-11-16",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
+      "postedAt": "2026-11-30",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 66,
       "matchTier": "top",
       "id": "affad3327cb1ee",
-      "sourceId": "willhaben-region-4",
+      "sourceId": "willhaben-region-1",
       "missingChecks": 0,
       "sourceJobId": "13292474",
-      "expiresAt": "2027-01-29"
+      "expiresAt": "2027-01-30"
     },
     {
       "title": "Thekenkraft (m/w/x)",
@@ -1106,7 +1106,7 @@
       "provider": "karriere.at",
       "discoveryUrl": "https://www.karriere.at/jobs/gastronomie/feldbach",
       "postedAt": "2026-11-29T05:30:06+01:00",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 66,
       "matchTier": "review",
@@ -1161,7 +1161,7 @@
       "source": "Firmenwebsite",
       "sourceUrl": "https://jobs.legenstein.at/offene-stellen/reinigungskraft",
       "applyUrl": "https://jobs.legenstein.at/deine-bewerbung",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "missingChecks": 0,
       "provider": "Vulkanlandhotel Legenstein",
@@ -1197,21 +1197,21 @@
       "tasks": [
         "Mitarbeiter:in ab sofort"
       ],
-      "source": "willhaben – Südoststeiermark Seite 3",
+      "source": "willhaben – Südoststeiermark Seite 1",
       "sourceUrl": "https://www.willhaben.at/jobs/job/mitarbeiter-in-in-der-zeitungszustellung/13202553",
       "applyUrl": "https://www.willhaben.at/jobs/job/mitarbeiter-in-in-der-zeitungszustellung/13202553",
       "provider": "willhaben.at",
-      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
+      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
       "sourceJobId": "13202553",
-      "postedAt": "2026-11-23",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "postedAt": "2026-11-30",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 64,
       "matchTier": "review",
       "id": "c3a53f5a897c52",
       "missingChecks": 0,
-      "expiresAt": "2027-01-29",
-      "sourceId": "willhaben-region-3"
+      "expiresAt": "2027-01-30",
+      "sourceId": "willhaben-region-1"
     },
     {
       "title": "Klinische:r Psycholog:in",
@@ -1248,13 +1248,13 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
       "sourceJobId": "13296316",
       "postedAt": "2026-11-26",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 64,
       "matchTier": "review",
       "id": "dacedb23a3dd53",
       "sourceId": "willhaben-region-1",
-      "expiresAt": "2027-01-29",
+      "expiresAt": "2027-01-30",
       "missingChecks": 0
     },
     {
@@ -1305,13 +1305,13 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
       "sourceJobId": "13275042",
       "postedAt": "2026-11-27",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 64,
       "matchTier": "review",
       "id": "200d37f239ae6f",
       "sourceId": "willhaben-region-1",
-      "expiresAt": "2027-01-29",
+      "expiresAt": "2027-01-30",
       "missingChecks": 0
     },
     {
@@ -1419,7 +1419,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
       "sourceJobId": "13289020",
       "postedAt": "2026-11-05",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 64,
       "matchTier": "review",
@@ -1442,7 +1442,7 @@
       "morningFriendly": false,
       "weekendRequired": false,
       "salary": "im Inserat nicht konkret angegeben",
-      "description": "klinische/n und Gesundheitspsychologen/in arcus Personalmanagement GmbH Bad Gleichenberg klinische/n und Gesundheitspsychologen/in Deutschlandsberg Die arcus Personalmanagement GmbH sucht für ihren Kunden eine/n klinische/n und Gesundheitspsychologen/in (m,w,d) für einen Kindergarten in Deutschlandsberg. Sie verfügen über: * Abgeschlossene Ausbildung zum/r klinischen und Gesundheitspsychologen/in * Freude im Umgang mit Kindern * Flexibilität und Einfühlungsvermögen * PKW von Vorteil Was wir bieten: * Arbeitsbeginn: nach Absprache * Arbeitsausmaß: 5 Stunden * Arbeitszeit: Nach Absprache Für die ausgeschriebene Position klinische/n und Gesundheitspsychologen/in gilt ein Grundgehalt auf Vollzeitbasis von monatlich mindestens EUR 4.020,57 brutto im Dauerdienstverhältnis. Vordienstzeiten werden berücksichtigt. Wir haben Ihr Interesse geweckt? Dann bewerben Sie sich bitte ausschließlich unter: www.arcuspersonal.com - offene Stellen Kontaktdaten: Herrengasse 28/III • A-8010 Graz • Tel.: +43 (0)316/ 890 850 office@arcuspersonal.com • www.arcuspersonal.com",
+      "description": "klinische/n und Gesundheitspsychologen/in arcus Personalmanagement GmbH Bad Gleichenberg klinische/n und Gesundheitspsychologen/in Deutschlandsberg Die arcus Personalmanagement GmbH sucht für ihren Kunden eine/n klinische/n und Gesundheitspsychologen/in (m,w,d) für einen Kindergarten in Deutschlandsberg. Sie verfügen über: * Abgeschlossene Ausbildung zum/r klinischen und Gesundheitspsychologen/in * Freude im Umgang mit Kindern * Flexibilität und Einfühlungsvermögen * PKW von Vorteil Was wir bieten: * Arbeitsbeginn: nach Absprache * Arbeitsausmaß: 5 Stunden * Arbeitszeit: Nach Absprache Für die ausgeschriebene Position klinische/n und Gesundheitspsychologen/in gilt ein Grundgehalt auf Vollzeitbasis von monatlich mindestens EUR 4.020,57 brutto im Dauerdienstverhältnis. Vordienstzeiten werden berücksichtigt. Wir haben Ihr Interesse geweckt? Dann bewerben Sie sich bitte ausschließlich unter: www.arcuspersonal.com – offene Stellen Kontaktdaten: Herrengasse 28/III • A-8010 Graz • Tel.: +43 (0)316/ 890 850 office@arcuspersonal.com • www.arcuspersonal.com",
       "fitReasons": [
         "Kurze Fahrt von ungefähr 24 Minuten",
         "Teilzeit ist ausgeschrieben"
@@ -1464,13 +1464,13 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=4",
       "sourceJobId": "13126387",
       "postedAt": "2026-11-08",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 62,
       "matchTier": "review",
       "id": "5cabf14a51867c",
       "missingChecks": 0,
-      "expiresAt": "2027-01-29",
+      "expiresAt": "2027-01-30",
       "sourceId": "willhaben-region-4"
     },
     {
@@ -1519,7 +1519,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
       "sourceJobId": "13294635",
       "postedAt": "2026-11-29",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 58,
       "matchTier": "review",
@@ -1565,7 +1565,7 @@
       "provider": "GO GNAS",
       "discoveryUrl": "https://www.gnas.gv.at/sites/freie-arbeitsstellen",
       "sourceJobId": "4-monteurin-hkls-projekt",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "description": "4 Monteur/in HKLS Projekt Roth Handel-&Bauhandwerkservice GmbH E-Mail: C.Kumpitsch@roth-diehandwerksmeister.at Montage und Installationen von gebäudetechnischen Anlagen (Heizung, Klima, Lüftung, Sanitär) bei Projekten im gewerblichen Bereich (Hotelerie, Büro- und Geschäftsgebäude, hochwertige Wohnbauten, öffentliche Einrichtungen) • Termingerechte Materialanforderung und Vorbereitung des Materials • Offene Kommunikation und enge Zusammenarbeit im Team (Montage, Projektleitung,...)",
       "contact": {
@@ -1610,7 +1610,7 @@
       "provider": "GO GNAS",
       "discoveryUrl": "https://www.gnas.gv.at/sites/freie-arbeitsstellen",
       "sourceJobId": "2-obermonteurin-hklsprojekt",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "description": "2 Obermonteur/in HKLS/Projekt Roth Handel-&Bauhandwerkservice GmbH E-Mail: C.Kumpitsch@roth-diehandwerksmeister.at Montage und Installationen von gebäudetechnischen Anlagen (Heizung, Klima, Lüftung, Sanitär) bei Projekten im gewerblichen Bereich (Hotelerie, Büro- und Geschäftsgebäude, hochwertige Wohnbauten, öffentliche Einrichtungen) • Eigenverantwortliche Abwicklung von Baustellen in Zusammenarbeit mit der Projektleitung • Führen von Montagepersonal • Baustellenkoordination und -dokumentation • Termingerechte Materialanforderung",
       "contact": {
@@ -1655,7 +1655,7 @@
       "provider": "GO GNAS",
       "discoveryUrl": "https://www.gnas.gv.at/sites/freie-arbeitsstellen",
       "sourceJobId": "1-verkaufsberaterin-aussendienst-mwd-fenstertuerentoresonnenschutz",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "description": "1 Verkaufsberater/in Außendienst (m/w/d) -Fenster/Türen/Tore/Sonnenschutz Pock GmbH. Burgfried 145 8342 Gnas Mobil: 06642519042 Web: www.pockdach.at Ihre Aufgaben: Bedarfsermittlung und individuelle Beratung zu Fenster-, Türen-, Tor- und Sonnenschutzlösungen, Erstellung von Angeboten in Zusammenarbeit mit dem Innendienst, Präsentation unserer Produkte beim Kunden vor Ort, Arbeiten mit Stammkunden und Finden von Neukunden, Montageeinteilung und Abrechnung; Ihr Profil: idealerweise kaufmännische oder technische Ausbildung (Tischlerlehre von Vorteil), technisches Verständnis für Fenster-, Tür- und Sonnenschutzsysteme, kommunikative, überzeugende und lösungsorientierte Persönlichkeit, selbstständige, strukturierte und ergebnisorientierte Arbeitsweise, Führerschein Klasse B; Wir bieten: eine verantwortungsvolle Dauerposition und die Sicherheit eines etablierten, erfolgreichen Unternehmens, eigenen Firmenwagen, Laptop und Handy, flexible Arbeitszeiten & eigenständige Tourenplanung, ein motiviertes, wertschätzendes Team und langfristige Perspektiven, Teilnahme an Schulungen und Firmenveranstaltungen Bezahlung: 2807,00 brutto",
       "contact": {
@@ -1700,7 +1700,7 @@
       "provider": "GO GNAS",
       "discoveryUrl": "https://www.gnas.gv.at/sites/freie-arbeitsstellen",
       "sourceJobId": "reinigungskraft",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "description": "Reinigungskraft Firma: Gnesaha Pflege GmbH 8342 Gnas 114 Ansprechperson: Mag. Kampus Ivanka Tel.: 03151 / 20 186 14 i.kampus@gnesaha.at",
       "contact": {
@@ -1758,7 +1758,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
       "sourceJobId": "13292840",
       "postedAt": "2026-11-24",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 53,
       "matchTier": "review",
@@ -1897,7 +1897,7 @@
       "provider": "GO GNAS",
       "discoveryUrl": "https://www.gnas.gv.at/sites/freie-arbeitsstellen",
       "sourceJobId": "1-instandhalterin-gesucht",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "description": "1 Instandhalter/in gesucht Gesellmann Mischfuttererzeugung GmbH Kohlberg 63 8342 Gnas Tel.: 031512221 E-Mail: a.gsellmann@gsellmann.com laufende Instandhaltung der Maschinen für die Futtermittelherstellung, Tausch diverser Ersatzteile, Lagerhaltung und Mitwirkung bei der Bestellung von Ersatzteilen; Anforderungen: technisches Grundverständnis, Bereitschaft für flexible Tätigkeiten in einem Mischfutterwerk, Selbstständigkeit und Eigeninitiative, zuverlässiges, genaues und verantwortungsbewusstes Arbeiten; Wir bieten: langfristige Anstellung in einem zukunftsicheren Unternehmen, kollegiales Umfeld, Arbeiten hauptsächlich im 2er Team, Arbeitskleidung sowie Werkzeug werden selbstverständlich zur Verfügung gestellt, Arbeitszeit von Montag bis Freitag Bezahlung: 2.800 ,- € brutto auf Basis 40 Stunden Woche",
       "contact": {
@@ -1943,7 +1943,7 @@
       "provider": "GO GNAS",
       "discoveryUrl": "https://www.gnas.gv.at/sites/freie-arbeitsstellen",
       "sourceJobId": "1-dachdeckerspengler",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "description": "1 Dachdecker/Spengler Pock GmbH Burgfried 145, 8342 Gnas Mobil: 06642519042 E-Mail: v.pock@pockdach.at Aufgabengebiet: allgemeine Spengler- und Dachdeckerarbeiten, Flachdach und Steildach, Neubau und Sanierungsarbeiten; Dein Profil: abgeschlossene Lehre als Spengler oder Dachdecker, einschlägige mehrjährige Berufserfahrung, Führerschein B, du arbeitest zuverlässig und gerne in einem 2er bis 3er Team; Wir bieten: arbeiten in einem tollen Team, Arbeitskleidung und sonstige Benefits (z.B: Prämien), Mindestlohn lt. KV - Überzahlung abhängig von Qualifikation und Berufserfahrung, kollegialer Führungsstil, ausgezeichnetes Betriebsklima, keine auswärtigen Baustellen, geregelte Arbeitszeiten und abwechslungsreiche Tätigkeiten",
       "contact": {
@@ -1989,7 +1989,7 @@
       "provider": "GO GNAS",
       "discoveryUrl": "https://www.gnas.gv.at/sites/freie-arbeitsstellen",
       "sourceJobId": "1-kfz-techniker",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "description": "1 KFZ-Techniker Autohaus W. & H. Trummer GmbH & CO KG Gnas 120, 8342 Gnas Tel.: 06645741267 E-Mail: office@autohaus-trummer.at Wir suchen zum sofortigen Eintritt einen KFZ-Techniker mit abgeschlossener Ausbildung für unseren Betrieb in Gnas.",
       "contact": {
@@ -2035,7 +2035,7 @@
       "provider": "GO GNAS",
       "discoveryUrl": "https://www.gnas.gv.at/sites/freie-arbeitsstellen",
       "sourceJobId": "1-maurer-hochbauer",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "description": "1 Maurer - Hochbauer Pock GmbH. Burgfried 145, 8342 Gnas Mobil: 06642519042 E-Mail: v.pock@pockdach.at Web: www.pockdach.at Allgemeine Maurerarbeiten, Baupläne lesen und umsetzen, Neubau, Errichtung von Bauwerken und Bauwerksteilen, Sanierungs und Umbauarbeiten; Dein Profil: abgeschlossene Lehre und mehrjährige Berufserfahrung erwünscht, Eigenverantwortung und strukturierte Arbeitsweise, Bezahlung nach KV, Überzahlung je nach Qualifikation und Praxis möglich, keine auswärtigen Baustellen, geregelte Arbeitszeiten, abwechlungsreiche Tätigkeiten",
       "contact": {
@@ -2081,7 +2081,7 @@
       "provider": "GO GNAS",
       "discoveryUrl": "https://www.gnas.gv.at/sites/freie-arbeitsstellen",
       "sourceJobId": "1-pflegefachassistentinnen",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "description": "1 Pflege(fach)assistent:innen Österreichisches Rotes Kreuz Mobil: 0676875440031 E-Mail: Roswitha.schiefer@st.roteskreuz.at",
       "contact": {
@@ -2128,7 +2128,7 @@
       "provider": "GO GNAS",
       "discoveryUrl": "https://www.gnas.gv.at/sites/freie-arbeitsstellen",
       "sourceJobId": "1-steinmetzfacharbeiterin",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "description": "1 Steinmetzfacharbeiter/in Naturstein Trummer GmbH Burgfried 205 8342 Gnas Tel.: 0315151980 E-Mail: manuela.hoefler@naturstein-trummer.at Web: www.naturstein-trummer.at 1 Steinmetzfacharbeiter/in für Montageleistungen im Grabmalbereich und/oder Baubereich Küchenmontagen Ihr Profil: handwerkliches Geschick, Motivation, Belastbarkeit und Genauigkeit, Teamfähigkeit, Führerschein B,C; Was Sie erwartet: Montagen aller Art (Küchenplatten, Bodenverlegung, Gräber etc.), Aufnahme in unser familiär geführtes Team, intensive Einschulung in den Arbeitsbereich Bezahlung: Bezahlung laut Kollektiv - Überzahlung je nach Qualifikation möglich",
       "contact": {
@@ -2174,7 +2174,7 @@
       "provider": "GO GNAS",
       "discoveryUrl": "https://www.gnas.gv.at/sites/freie-arbeitsstellen",
       "sourceJobId": "1-zimmerer-holzbau",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "description": "1 Zimmerer-Holzbau Pock GmbH Burgfried 145, 8342 Gnas Mobil: 06642519042 E-Mail: v.pock@pockdach.at Aufgabengebiet: allgemeine Arbeiten mit Holz, Dachstühle, Carports, Fassaden, Zäune; Dein Profil: Du arbeitest zuverlässig und gerne in einem 2er bis 3er Team., Wir bieten: arbeiten in einem tollen Team, Arbeitskleidung und sonstige Benefits, Mindeststundenlohn laut KV, Überzahlung abhängig von Ihrer Qualifikation und Berufserfahrung, kollegialer Führungsstil und ein ausgezeichnetes Betriebsklima, keine auswärtigen Baustellen, geregelte Arbeitszeiten, abwechslungsreiche Tätigkeiten",
       "contact": {
@@ -2220,7 +2220,7 @@
       "provider": "GO GNAS",
       "discoveryUrl": "https://www.gnas.gv.at/sites/freie-arbeitsstellen",
       "sourceJobId": "heimhilfe",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "description": "Heimhilfe Firma: Gnesaha Pflege GmbH 8342 Gnas 114 Ansprechperson: Mag. Kampus Ivanka Tel.: 03151 / 20 186 14 i.kampus@gnesaha.at",
       "contact": {
@@ -2266,7 +2266,7 @@
       "provider": "GO GNAS",
       "discoveryUrl": "https://www.gnas.gv.at/sites/freie-arbeitsstellen",
       "sourceJobId": "diplomierte-gesundheits-und-krankenpflegerin",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "description": "Diplomierte Gesundheits-und KrankenpflegerIn Firma: Gnesaha Pflege GmbH 8342 Gnas 114 Ansprechperson: Mag. Kampus Ivanka Tel.: 03151 / 20 186 14 i.kampus@gnesaha.at",
       "contact": {
@@ -2316,7 +2316,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=4",
       "sourceJobId": "13276927",
       "postedAt": "2026-11-18",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 49,
       "matchTier": "review",
@@ -2365,7 +2365,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
       "sourceJobId": "13285740",
       "postedAt": "2026-11-25",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 49,
       "matchTier": "review",
@@ -2414,7 +2414,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
       "sourceJobId": "13285728",
       "postedAt": "2026-11-25",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 49,
       "matchTier": "review",
@@ -2464,21 +2464,21 @@
         "Du unterstützt bei Bedarfsermittlung, Bestellung, Warenwirtschaft und Preisauszeichnung",
         "Qualifikationen, die du mitbringst"
       ],
-      "source": "willhaben – Südoststeiermark Seite 2",
+      "source": "willhaben – Südoststeiermark Seite 3",
       "sourceUrl": "https://www.willhaben.at/jobs/job/mitarbeiter-in-kuechenverkauf-mit-kuechenplanung-m-w-d/13257140",
       "applyUrl": "https://www.willhaben.at/jobs/job/mitarbeiter-in-kuechenverkauf-mit-kuechenplanung-m-w-d/13257140",
       "provider": "willhaben.at",
-      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
+      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
       "sourceJobId": "13257140",
       "postedAt": "2026-11-25",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 48,
       "matchTier": "review",
       "id": "360098834778c1",
       "missingChecks": 0,
-      "expiresAt": "2027-01-29",
-      "sourceId": "willhaben-region-2"
+      "expiresAt": "2027-01-30",
+      "sourceId": "willhaben-region-3"
     },
     {
       "title": "Kundenberater Spielwaren (m/w/d)",
@@ -2509,20 +2509,20 @@
       "tasks": [
         "Mitarbeiter:in ab sofort"
       ],
-      "source": "willhaben – Südoststeiermark Seite 4",
+      "source": "willhaben – Südoststeiermark Seite 1",
       "sourceUrl": "https://www.willhaben.at/jobs/job/kundenberater-spielwaren-m-w-d/13266408",
       "applyUrl": "https://www.willhaben.at/jobs/job/kundenberater-spielwaren-m-w-d/13266408",
       "provider": "willhaben.at",
-      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=4",
+      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
       "sourceJobId": "13266408",
-      "postedAt": "2026-11-16",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "postedAt": "2026-11-30",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 48,
       "matchTier": "review",
       "id": "d57ad89438cd0a",
-      "sourceId": "willhaben-region-4",
-      "expiresAt": "2027-01-29",
+      "sourceId": "willhaben-region-1",
+      "expiresAt": "2027-01-30",
       "missingChecks": 0
     },
     {
@@ -2575,7 +2575,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
       "sourceJobId": "13288924",
       "postedAt": "2026-11-26",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 48,
       "matchTier": "review",
@@ -2585,7 +2585,7 @@
         "name": "MALE",
         "email": "kijuz@hilfswerk-steiermark.at"
       },
-      "expiresAt": "2027-01-29",
+      "expiresAt": "2027-01-30",
       "missingChecks": 0
     },
     {
@@ -2625,20 +2625,20 @@
         "Abgeschlossene Ausbildung im Einzelhandel (z. B. Kaufmann/Kauffrau im Einzelhandel)",
         "idealerweise mit Schwerpunkt Einrichtungsberatung; Quereinsteiger:innen mit starker Verkaufspraxis und Wohnaffinität sind ebenfalls willkommen."
       ],
-      "source": "willhaben – Südoststeiermark Seite 3",
+      "source": "willhaben – Südoststeiermark Seite 1",
       "sourceUrl": "https://www.willhaben.at/jobs/job/einrichtungsberater-in-mit-verkauf-24-h-woche-m-w-d/13290009",
       "applyUrl": "https://www.willhaben.at/jobs/job/einrichtungsberater-in-mit-verkauf-24-h-woche-m-w-d/13290009",
       "provider": "willhaben.at",
-      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
+      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
       "sourceJobId": "13290009",
-      "postedAt": "2026-11-23",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "postedAt": "2026-11-30",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 48,
       "matchTier": "review",
       "id": "0477f0fdbb3eff",
-      "sourceId": "willhaben-region-3",
-      "expiresAt": "2027-01-29",
+      "sourceId": "willhaben-region-1",
+      "expiresAt": "2027-01-30",
       "missingChecks": 0
     },
     {
@@ -2684,13 +2684,13 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
       "sourceJobId": "13293057",
       "postedAt": "2026-11-24",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 48,
       "matchTier": "review",
       "id": "608beb197b0967",
       "sourceId": "willhaben-region-3",
-      "expiresAt": "2027-01-29",
+      "expiresAt": "2027-01-30",
       "missingChecks": 0
     },
     {
@@ -2729,20 +2729,20 @@
         "Zuverlässige und selbstständige Arbeitsweise",
         "Freude am Umgang mit Kunden und ein freundliches Auftreten"
       ],
-      "source": "willhaben – Südoststeiermark Seite 1",
+      "source": "willhaben – Südoststeiermark Seite 2",
       "sourceUrl": "https://www.willhaben.at/jobs/job/aushilfe-lager-m-w-d/13293983",
       "applyUrl": "https://www.willhaben.at/jobs/job/aushilfe-lager-m-w-d/13293983",
       "provider": "willhaben.at",
-      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
+      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
       "sourceJobId": "13293983",
       "postedAt": "2026-11-26",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 48,
       "matchTier": "review",
       "id": "2aab404d7e90f2",
-      "sourceId": "willhaben-region-1",
-      "expiresAt": "2027-01-29",
+      "sourceId": "willhaben-region-2",
+      "expiresAt": "2027-01-30",
       "missingChecks": 0
     },
     {
@@ -2792,14 +2792,62 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
       "sourceJobId": "13296412",
       "postedAt": "2026-11-26",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 48,
       "matchTier": "review",
       "id": "ce2e2b906f5bc9",
       "sourceId": "willhaben-region-1",
-      "expiresAt": "2027-01-29",
+      "expiresAt": "2027-01-30",
       "missingChecks": 0
+    },
+    {
+      "title": "Ordinationsassistent/in",
+      "company": "Ordination Dr. Ganser",
+      "location": "Feldbach",
+      "distanceKm": 14,
+      "driveMinutes": 18,
+      "distanceEstimated": false,
+      "employmentType": [
+        "Teilzeit",
+        "Vollzeit"
+      ],
+      "schedule": "Teilzeit · Vollzeit · genaue Zeiten laut Inserat",
+      "morningFriendly": false,
+      "weekendRequired": false,
+      "salary": "ab € 3 000 brutto/Monat",
+      "description": "Ordinationsassistent/in 30 - 38,5 Std./Woche Ordination Dr. Ganser Feldbach Ordinationsassistent/in von Augenarzt in Feldbach gesucht, 30-38,5 Std./Woche Vollzeit (38,5h) zwischen EUR 2.800 - 3.000, je nach Vorkenntnissen Überzahlung möglich Arbeitsbeginn nach Vereinbarung Matura, sehr gute EDV-, sehr gute Deutsch- und Rechtschreibkenntnisse Berufserfahrung im medizinischen/augenärztlichen Umfeld von Vorteil, z.B. Optometrist/in, Orthoptist/in, Optiker/in, gerne auch engagierte Quereinsteiger Selbständige, genaue und zuverlässige Arbeitsweise, hohes Maß an Belastbarkeit Freude am Umgang mit Menschen und serviceorientiertes Auftreten Bitte Lernbereitschaft, Teamfähigkeit und Verlässlichkeit mitbringen Wir freuen uns auf Ihre Bewerbung, selbstverständlich wird diese vertraulich behandelt Weiterführende Informationen unter www.augenarzt-ganser.net",
+      "fitReasons": [
+        "Kurze Fahrt von ungefähr 18 Minuten",
+        "Teilzeit ist ausgeschrieben"
+      ],
+      "concerns": [
+        "Vormittagszeiten müssen direkt abgeklärt werden"
+      ],
+      "requirements": [
+        "Anforderungen bitte in der Originalanzeige prüfen"
+      ],
+      "tasks": [
+        "Mitarbeiter:in ab sofort"
+      ],
+      "source": "willhaben – Südoststeiermark Seite 1",
+      "sourceUrl": "https://www.willhaben.at/jobs/job/ordinationsassistent-in/13297206",
+      "applyUrl": "https://www.willhaben.at/jobs/job/ordinationsassistent-in/13297206",
+      "provider": "willhaben.at",
+      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
+      "sourceJobId": "13297206",
+      "postedAt": "2026-11-30",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
+      "status": "active",
+      "fitScore": 48,
+      "matchTier": "review",
+      "id": "11c2a17ec8a930",
+      "sourceId": "willhaben-region-1",
+      "contact": {
+        "name": "Ganser",
+        "email": "dr.ganser@gmx.net"
+      },
+      "expiresAt": "2026-12-30"
     },
     {
       "title": "Freiwillige:r im Bezirksverein Südoststeiermark",
@@ -2845,7 +2893,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
       "sourceJobId": "13222029",
       "postedAt": "2026-11-17",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 46,
       "matchTier": "review",
@@ -3018,7 +3066,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
       "sourceJobId": "13285736",
       "postedAt": "2026-11-25",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 44,
       "matchTier": "review",
@@ -3067,7 +3115,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
       "sourceJobId": "13291406",
       "postedAt": "2026-11-26",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 44,
       "matchTier": "review",
@@ -3116,7 +3164,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
       "sourceJobId": "13291405",
       "postedAt": "2026-11-26",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 44,
       "matchTier": "review",
@@ -3165,7 +3213,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
       "sourceJobId": "13291402",
       "postedAt": "2026-11-26",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 44,
       "matchTier": "review",
@@ -3218,13 +3266,13 @@
       "provider": "karriere.at",
       "discoveryUrl": "https://www.karriere.at/jobs/sekretariat/feldbach",
       "postedAt": "2026-11-28T00:00:00+01:00",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
-      "status": "active",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
+      "status": "uncertain",
       "fitScore": 42,
       "matchTier": "review",
       "id": "16a0062a6f4361",
       "sourceId": "karriere-secretary-feldbach",
-      "missingChecks": 0
+      "missingChecks": 1
     },
     {
       "title": "Einzelhandelskauffrau/-mann Red Zac Shop Bad Radkersburg (m/w/d)",
@@ -3327,7 +3375,7 @@
       "provider": "karriere.at",
       "discoveryUrl": "https://www.karriere.at/jobs/teilzeit/feldbach",
       "postedAt": "2026-11-25T16:41:53+01:00",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 40,
       "matchTier": "review",
@@ -3419,7 +3467,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
       "sourceJobId": "13289363",
       "postedAt": "2026-11-20",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 39,
       "matchTier": "review",
@@ -3469,7 +3517,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
       "sourceJobId": "13285735",
       "postedAt": "2026-11-11",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 38,
       "matchTier": "review",
@@ -3567,19 +3615,19 @@
       "tasks": [
         "Mitarbeiter:in ab sofort"
       ],
-      "source": "willhaben – Südoststeiermark Seite 2",
+      "source": "willhaben – Südoststeiermark Seite 3",
       "sourceUrl": "https://www.willhaben.at/jobs/job/mitarbeiter-portier-empfangsdienst-m-w-d-im-spital-im-nachtdiens/13291099",
       "applyUrl": "https://www.willhaben.at/jobs/job/mitarbeiter-portier-empfangsdienst-m-w-d-im-spital-im-nachtdiens/13291099",
       "provider": "willhaben.at",
-      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
+      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
       "sourceJobId": "13291099",
       "postedAt": "2026-11-11T14:43:41.693",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 35,
       "matchTier": "review",
       "id": "7502d55b93e639",
-      "sourceId": "willhaben-region-2",
+      "sourceId": "willhaben-region-3",
       "missingChecks": 0
     },
     {
@@ -3992,19 +4040,19 @@
       "tasks": [
         "Mitarbeiter:in ab sofort"
       ],
-      "source": "willhaben – Südoststeiermark Seite 1",
+      "source": "willhaben – Südoststeiermark Seite 2",
       "sourceUrl": "https://www.willhaben.at/jobs/job/sozialpaedagogische-fachkraft-fuer-die-wohngemeinschaft-fehring-/13196374",
       "applyUrl": "https://www.willhaben.at/jobs/job/sozialpaedagogische-fachkraft-fuer-die-wohngemeinschaft-fehring-/13196374",
       "provider": "willhaben.at",
-      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
+      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
       "sourceJobId": "13196374",
       "postedAt": "2026-04-23T09:02:32.490",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 34,
       "matchTier": "review",
       "id": "2e5a2131045521",
-      "sourceId": "willhaben-region-1",
+      "sourceId": "willhaben-region-2",
       "missingChecks": 0
     },
     {
@@ -4058,7 +4106,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
       "sourceJobId": "13275763",
       "postedAt": "2026-10-19",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 34,
       "matchTier": "review",
@@ -4101,7 +4149,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
       "sourceJobId": "13277503",
       "postedAt": "2026-10-08T13:34:22.835",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 34,
       "matchTier": "review",
@@ -4143,7 +4191,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
       "sourceJobId": "13277502",
       "postedAt": "2026-10-08T13:33:13.010",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 34,
       "matchTier": "review",
@@ -4236,7 +4284,7 @@
       "applyUrl": "https://www.karriere.at/jobs/10040445",
       "provider": "karriere.at",
       "discoveryUrl": "https://www.karriere.at/jobs/teilzeit/feldbach",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 34,
       "matchTier": "review",
@@ -4277,7 +4325,7 @@
       "provider": "GO GNAS",
       "discoveryUrl": "https://www.gnas.gv.at/sites/freie-arbeitsstellen",
       "sourceJobId": "4-monteurin-elektro",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "description": "4 Monteur:in Elektro Roth Handel-&Bauhandwerkservice GmbH Gnas 135 8342 Gnas Mobil: 06646270136 E-Mail: C.Kumpitsch@roth-diehandwerksmeister.at Wir suchen 4 Monteure für den Elektrobereich.",
       "contact": {
@@ -4323,7 +4371,7 @@
       "provider": "GO GNAS",
       "discoveryUrl": "https://www.gnas.gv.at/sites/freie-arbeitsstellen",
       "sourceJobId": "buerofachkraft-gesucht",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "description": "Bürofachkraft gesucht Fa. Elektrotechnik Josef Kreiner Gnas 134, 8342 Gnas Bewerbungen an: buchhaltung@mediaplus-austria.com oder telefonisch : 0664 3811522 Stand: 25.11.2026",
       "contact": {
@@ -4378,21 +4426,21 @@
         "uns nachweislich nachhaltig für die Zukunft unserer Kinder",
         "und Jugendlicher weiter."
       ],
-      "source": "willhaben – Südoststeiermark Seite 3",
+      "source": "willhaben – Südoststeiermark Seite 1",
       "sourceUrl": "https://www.willhaben.at/jobs/job/praktikant-in-fuer-die-wohngemeinschaft-fehring-m-w-d/13102070",
       "applyUrl": "https://www.willhaben.at/jobs/job/praktikant-in-fuer-die-wohngemeinschaft-fehring-m-w-d/13102070",
       "provider": "willhaben.at",
-      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
+      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
       "sourceJobId": "13102070",
-      "postedAt": "2026-11-23",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "postedAt": "2026-11-30",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 32,
       "matchTier": "review",
       "id": "6ac809c70dc919",
       "missingChecks": 0,
-      "expiresAt": "2027-01-29",
-      "sourceId": "willhaben-region-3"
+      "expiresAt": "2027-01-30",
+      "sourceId": "willhaben-region-1"
     },
     {
       "title": "Assistenz der Geschäftsführung (m/w/d)",
@@ -4519,20 +4567,20 @@
       "tasks": [
         "Lehre ab sofort"
       ],
-      "source": "willhaben – Südoststeiermark Seite 1",
+      "source": "willhaben – Südoststeiermark Seite 2",
       "sourceUrl": "https://www.willhaben.at/jobs/job/lehrling-fuer-den-beruf-koch-m-w-d/13156338",
       "applyUrl": "https://www.willhaben.at/jobs/job/lehrling-fuer-den-beruf-koch-m-w-d/13156338",
       "provider": "willhaben.at",
-      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
+      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
       "sourceJobId": "13156338",
       "postedAt": "2026-02-04T10:31:07.861",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 31,
       "matchTier": "review",
       "id": "054369b57fa228",
       "missingChecks": 0,
-      "sourceId": "willhaben-region-1"
+      "sourceId": "willhaben-region-2"
     },
     {
       "title": "Lehrling für den Beruf Fleischverarbeiter (m/w/d)",
@@ -4568,7 +4616,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
       "sourceJobId": "13158631",
       "postedAt": "2026-02-11T08:41:56.750",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 31,
       "matchTier": "review",
@@ -4610,7 +4658,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
       "sourceJobId": "13153788",
       "postedAt": "2026-01-27T15:34:29.389",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 31,
       "matchTier": "review",
@@ -4696,19 +4744,19 @@
       "tasks": [
         "Mitarbeiter:in ab sofort"
       ],
-      "source": "willhaben – Südoststeiermark Seite 3",
+      "source": "willhaben – Südoststeiermark Seite 1",
       "sourceUrl": "https://www.willhaben.at/jobs/job/dachdecker-spengler-m-w-d-komm-ins-team-hsp/13278901",
       "applyUrl": "https://www.willhaben.at/jobs/job/dachdecker-spengler-m-w-d-komm-ins-team-hsp/13278901",
       "provider": "willhaben.at",
-      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
+      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
       "sourceJobId": "13278901",
       "postedAt": "2026-10-12T16:58:29.474",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 31,
       "matchTier": "review",
       "id": "80b624385b0189",
-      "sourceId": "willhaben-region-3",
+      "sourceId": "willhaben-region-1",
       "missingChecks": 0
     },
     {
@@ -4745,7 +4793,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=4",
       "sourceJobId": "13279846",
       "postedAt": "2026-10-15T10:54:19.324",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 31,
       "matchTier": "review",
@@ -4832,19 +4880,19 @@
       "tasks": [
         "Mitarbeiter:in ab sofort"
       ],
-      "source": "willhaben – Südoststeiermark Seite 3",
+      "source": "willhaben – Südoststeiermark Seite 1",
       "sourceUrl": "https://www.willhaben.at/jobs/job/betriebsschlosser-2-schicht-m-w-d/13287253",
       "applyUrl": "https://www.willhaben.at/jobs/job/betriebsschlosser-2-schicht-m-w-d/13287253",
       "provider": "willhaben.at",
-      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
+      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
       "sourceJobId": "13287253",
       "postedAt": "2026-11-02T08:58:37.458",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 31,
       "matchTier": "review",
       "id": "4db305117de390",
-      "sourceId": "willhaben-region-3",
+      "sourceId": "willhaben-region-1",
       "missingChecks": 0
     },
     {
@@ -4875,19 +4923,19 @@
       "tasks": [
         "Mitarbeiter:in unbefristet"
       ],
-      "source": "willhaben – Südoststeiermark Seite 2",
+      "source": "willhaben – Südoststeiermark Seite 3",
       "sourceUrl": "https://www.willhaben.at/jobs/job/kuechenhilfe-w-m-d-vollzeit-38-5-std-woche/13288174",
       "applyUrl": "https://www.willhaben.at/jobs/job/kuechenhilfe-w-m-d-vollzeit-38-5-std-woche/13288174",
       "provider": "willhaben.at",
-      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
+      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
       "sourceJobId": "13288174",
       "postedAt": "2026-11-03T14:45:20.763",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 31,
       "matchTier": "review",
       "id": "42823b05e5daf0",
-      "sourceId": "willhaben-region-2",
+      "sourceId": "willhaben-region-3",
       "missingChecks": 0
     },
     {
@@ -4917,19 +4965,19 @@
       "tasks": [
         "Mitarbeiter:in ab sofort"
       ],
-      "source": "willhaben – Südoststeiermark Seite 2",
+      "source": "willhaben – Südoststeiermark Seite 3",
       "sourceUrl": "https://www.willhaben.at/jobs/job/produktionsmitarbeiter-in/13290633",
       "applyUrl": "https://www.willhaben.at/jobs/job/produktionsmitarbeiter-in/13290633",
       "provider": "willhaben.at",
-      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
+      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
       "sourceJobId": "13290633",
       "postedAt": "2026-11-10T14:25:20.244",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 31,
       "matchTier": "review",
       "id": "1cb57bc3125221",
-      "sourceId": "willhaben-region-2",
+      "sourceId": "willhaben-region-3",
       "missingChecks": 0
     },
     {
@@ -4959,19 +5007,19 @@
       "tasks": [
         "Mitarbeiter:in ab sofort"
       ],
-      "source": "willhaben – Südoststeiermark Seite 2",
+      "source": "willhaben – Südoststeiermark Seite 3",
       "sourceUrl": "https://www.willhaben.at/jobs/job/lkw-und-baggerfahrer-in/13290632",
       "applyUrl": "https://www.willhaben.at/jobs/job/lkw-und-baggerfahrer-in/13290632",
       "provider": "willhaben.at",
-      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
+      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
       "sourceJobId": "13290632",
       "postedAt": "2026-11-10T14:22:01.518",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 31,
       "matchTier": "review",
       "id": "e2fbc48bbbba63",
-      "sourceId": "willhaben-region-2",
+      "sourceId": "willhaben-region-3",
       "missingChecks": 0
     },
     {
@@ -5009,7 +5057,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
       "sourceJobId": "13292002",
       "postedAt": "2026-11-13T11:26:34.225",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 31,
       "matchTier": "review",
@@ -5053,7 +5101,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
       "sourceJobId": "13292001",
       "postedAt": "2026-11-13T11:22:10.560",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 31,
       "matchTier": "review",
@@ -5095,7 +5143,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=4",
       "sourceJobId": "13296257",
       "postedAt": "2026-11-26T08:56:50.420",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 31,
       "matchTier": "review",
@@ -5137,7 +5185,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
       "sourceJobId": "13296705",
       "postedAt": "2026-11-27T11:45:47.962",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 31,
       "matchTier": "review",
@@ -5173,20 +5221,20 @@
       "tasks": [
         "Mitarbeiter:in ab sofort"
       ],
-      "source": "willhaben – Südoststeiermark Seite 3",
+      "source": "willhaben – Südoststeiermark Seite 1",
       "sourceUrl": "https://www.willhaben.at/jobs/job/maschinenbediener-zweischicht-m-w-d/13225317",
       "applyUrl": "https://www.willhaben.at/jobs/job/maschinenbediener-zweischicht-m-w-d/13225317",
       "provider": "willhaben.at",
-      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
+      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
       "sourceJobId": "13225317",
       "postedAt": "2026-06-15T11:20:52.433",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 29,
       "matchTier": "review",
       "id": "deaf9ac3a74cb4",
       "missingChecks": 0,
-      "sourceId": "willhaben-region-3"
+      "sourceId": "willhaben-region-1"
     },
     {
       "title": "Produktionsmitarbeiter 2-Schicht (m/w/d)",
@@ -5216,20 +5264,20 @@
       "tasks": [
         "Mitarbeiter:in ab sofort"
       ],
-      "source": "willhaben – Südoststeiermark Seite 2",
+      "source": "willhaben – Südoststeiermark Seite 3",
       "sourceUrl": "https://www.willhaben.at/jobs/job/produktionsmitarbeiter-2-schicht-m-w-d/13244916",
       "applyUrl": "https://www.willhaben.at/jobs/job/produktionsmitarbeiter-2-schicht-m-w-d/13244916",
       "provider": "willhaben.at",
-      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
+      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
       "sourceJobId": "13244916",
       "postedAt": "2026-07-22T15:53:25.252",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 29,
       "matchTier": "review",
       "id": "9b48cdfa0ac619",
       "missingChecks": 0,
-      "sourceId": "willhaben-region-2"
+      "sourceId": "willhaben-region-3"
     },
     {
       "title": "Hilfsarbeiter oder Ferialpraktikant",
@@ -5266,7 +5314,7 @@
       "provider": "GO GNAS",
       "discoveryUrl": "https://www.gnas.gv.at/sites/freie-arbeitsstellen",
       "sourceJobId": "hilfsarbeiter-oder-ferialpraktikant-gesucht",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "description": "Hilfsarbeiter oder Ferialpraktikant gesucht! Vollzeit (Mehr-/ Überstunden möglich) Dauer: 2 Monate Beginn: Sofort Anforderungen: technisches Verständnis bzw. Interesse, Freude mit Holz zu arbeiten, Ausdauer Aufgaben: Stammholz schneiden und spalten, Scheitholz auf Paletten schlichten,… Wir sind regionaler Brennholz- & Räucherspäneproduzent Kontakt: Christian Bichler, Burgfried 200, 8342 Gnas, +43 650 32 04 625",
       "contact": {
@@ -5402,7 +5450,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
       "sourceJobId": "13276060",
       "postedAt": "2026-10-05T16:22:00.015",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 28,
       "matchTier": "review",
@@ -5534,7 +5582,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
       "sourceJobId": "13293821",
       "postedAt": "2026-11-19T11:01:05.824",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 28,
       "matchTier": "review",
@@ -5556,7 +5604,7 @@
       "morningFriendly": false,
       "weekendRequired": false,
       "salary": "ab 2.454 € monatlich",
-      "description": "Gästeberatung, Getränke- und Imbisszubereitung, Registrierung und Check-In. Gute Deutsch- und EDV-Kenntnisse sind erforderlich. Überdurchschnittlicher Einstiegslohn. Mehr anzeigen Merken",
+      "description": "Gästeberatung, Getränke- und Imbisszubereitung, Registrierung und Check-In. Gute Deutsch- und EDV-Kenntnisse sind erforderlich. Überdurchschnittlicher Einstiegslohn und umfassende Einschulung werden geboten. Mehr anzeigen Merken",
       "fitReasons": [
         "Kurze Fahrt von ungefähr 18 Minuten"
       ],
@@ -5568,15 +5616,15 @@
       ],
       "tasks": [
         "Gästeberatung, Getränke- und Imbisszubereitung, Registrierung und Check-In.",
-        "Überdurchschnittlicher Einstiegslohn.",
+        "Überdurchschnittlicher Einstiegslohn und umfassende Einschulung werden geboten.",
         "Mehr anzeigen Merken"
       ],
       "source": "karriere.at – Gastronomie Feldbach",
-      "sourceUrl": "https://www.karriere.at/jobs/7908809",
-      "applyUrl": "https://www.karriere.at/jobs/7908809",
+      "sourceUrl": "https://www.karriere.at/jobs/7885264",
+      "applyUrl": "https://www.karriere.at/jobs/7885264",
       "provider": "karriere.at",
       "discoveryUrl": "https://www.karriere.at/jobs/gastronomie/feldbach",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 26,
       "matchTier": "review",
@@ -5618,7 +5666,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
       "sourceJobId": "13236450",
       "postedAt": "2026-07-06T09:19:38.691",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 26,
       "matchTier": "review",
@@ -5660,7 +5708,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
       "sourceJobId": "13254112",
       "postedAt": "2026-08-12T12:15:07.469",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 26,
       "matchTier": "review",
@@ -5702,7 +5750,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
       "sourceJobId": "13219322",
       "postedAt": "2026-06-02T10:26:15.618",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 26,
       "matchTier": "review",
@@ -5744,7 +5792,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
       "sourceJobId": "13219327",
       "postedAt": "2026-06-02T10:27:42.077",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 26,
       "matchTier": "review",
@@ -5916,19 +5964,19 @@
       "tasks": [
         "Lehre befristet"
       ],
-      "source": "willhaben – Südoststeiermark Seite 2",
+      "source": "willhaben – Südoststeiermark Seite 3",
       "sourceUrl": "https://www.willhaben.at/jobs/job/lehre-zum-einzelhandelskaufmann-m-w-d/13263123",
       "applyUrl": "https://www.willhaben.at/jobs/job/lehre-zum-einzelhandelskaufmann-m-w-d/13263123",
       "provider": "willhaben.at",
-      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
+      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
       "sourceJobId": "13263123",
       "postedAt": "2026-09-02T10:18:54",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 26,
       "matchTier": "review",
       "id": "842c028874a510",
-      "sourceId": "willhaben-region-2",
+      "sourceId": "willhaben-region-3",
       "missingChecks": 0
     },
     {
@@ -5965,7 +6013,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
       "sourceJobId": "13263118",
       "postedAt": "2026-09-02T10:16:45.917",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 26,
       "matchTier": "review",
@@ -6007,7 +6055,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
       "sourceJobId": "13266925",
       "postedAt": "2026-09-11T09:33:44.511",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 26,
       "matchTier": "review",
@@ -6049,13 +6097,13 @@
       "applyUrl": "https://www.karriere.at/jobs/10034369",
       "provider": "karriere.at",
       "discoveryUrl": "https://www.karriere.at/jobs/sekretariat/feldbach",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "uncertain",
       "fitScore": 26,
       "matchTier": "review",
       "id": "0d35a15c3d0deb",
       "sourceId": "karriere-secretary-feldbach",
-      "missingChecks": 1
+      "missingChecks": 2
     },
     {
       "title": "Tagesmutter:vater im eigenen Haushalt (Südoststeiermark)",
@@ -6084,19 +6132,19 @@
       "tasks": [
         "Mitarbeiter:in ab sofort"
       ],
-      "source": "willhaben – Südoststeiermark Seite 2",
+      "source": "willhaben – Südoststeiermark Seite 3",
       "sourceUrl": "https://www.willhaben.at/jobs/job/tagesmutter-vater-im-eigenen-haushalt-suedoststeiermark/13274013",
       "applyUrl": "https://www.willhaben.at/jobs/job/tagesmutter-vater-im-eigenen-haushalt-suedoststeiermark/13274013",
       "provider": "willhaben.at",
-      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
+      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
       "sourceJobId": "13274013",
       "postedAt": "2026-09-30T14:47:30.089",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 26,
       "matchTier": "review",
       "id": "41cb3c8908066a",
-      "sourceId": "willhaben-region-2",
+      "sourceId": "willhaben-region-3",
       "missingChecks": 0
     },
     {
@@ -6133,13 +6181,13 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=4",
       "sourceJobId": "13274709",
       "postedAt": "2026-10-01T16:10:00.549",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
-      "status": "active",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
+      "status": "uncertain",
       "fitScore": 26,
       "matchTier": "review",
       "id": "2e6fc8b76b995e",
       "sourceId": "willhaben-region-4",
-      "missingChecks": 0
+      "missingChecks": 1
     },
     {
       "title": "GWH Installateur (m/w/d)",
@@ -6175,7 +6223,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=4",
       "sourceJobId": "13277646",
       "postedAt": "2026-10-08T16:24:39.898",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 26,
       "matchTier": "review",
@@ -6210,19 +6258,19 @@
       "tasks": [
         "Leitung/Management ab sofort"
       ],
-      "source": "willhaben – Südoststeiermark Seite 3",
+      "source": "willhaben – Südoststeiermark Seite 1",
       "sourceUrl": "https://www.willhaben.at/jobs/job/pflegedienstleitung-fuer-das-pflegewohnhaus-st-peter-am-ottersba/13282061",
       "applyUrl": "https://www.willhaben.at/jobs/job/pflegedienstleitung-fuer-das-pflegewohnhaus-st-peter-am-ottersba/13282061",
       "provider": "willhaben.at",
-      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
+      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
       "sourceJobId": "13282061",
       "postedAt": "2026-10-19T12:18:26.920",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 26,
       "matchTier": "review",
       "id": "d9cd3584b65d4d",
-      "sourceId": "willhaben-region-3",
+      "sourceId": "willhaben-region-1",
       "missingChecks": 0
     },
     {
@@ -6252,19 +6300,19 @@
       "tasks": [
         "Mitarbeiter:in ab sofort"
       ],
-      "source": "willhaben – Südoststeiermark Seite 3",
+      "source": "willhaben – Südoststeiermark Seite 4",
       "sourceUrl": "https://www.willhaben.at/jobs/job/mitarbeiter-in-in-der-verpackung/13283217",
       "applyUrl": "https://www.willhaben.at/jobs/job/mitarbeiter-in-in-der-verpackung/13283217",
       "provider": "willhaben.at",
-      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=3",
+      "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=4",
       "sourceJobId": "13283217",
       "postedAt": "2026-10-21T13:25:06.508",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 26,
       "matchTier": "review",
       "id": "1154e9c521ceb5",
-      "sourceId": "willhaben-region-3",
+      "sourceId": "willhaben-region-4",
       "missingChecks": 0
     },
     {
@@ -6299,7 +6347,7 @@
       "applyUrl": "https://www.karriere.at/jobs/7904723",
       "provider": "karriere.at",
       "discoveryUrl": "https://www.karriere.at/jobs/gastronomie/feldbach",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 26,
       "matchTier": "review",
@@ -6342,7 +6390,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark?page=2",
       "sourceJobId": "13288624",
       "postedAt": "2026-11-04T12:45:03.570",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 26,
       "matchTier": "review",
@@ -6385,7 +6433,7 @@
       "discoveryUrl": "https://www.willhaben.at/jobs/suche/suedoststeiermark",
       "sourceJobId": "13289307",
       "postedAt": "2026-11-06T09:22:36.748",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 26,
       "matchTier": "review",
@@ -6427,7 +6475,7 @@
       "applyUrl": "https://www.karriere.at/jobs/10040068",
       "provider": "karriere.at",
       "discoveryUrl": "https://www.karriere.at/jobs/sekretariat/feldbach",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "fitScore": 26,
       "matchTier": "review",
@@ -6468,7 +6516,7 @@
       "provider": "GO GNAS",
       "discoveryUrl": "https://www.gnas.gv.at/sites/freie-arbeitsstellen",
       "sourceJobId": "pflegeassistentin-pflegefachassistentin",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "description": "PflegeassistentIn, PflegefachassistentIn Firma: Gnesaha Pflege GmbH 8342 Gnas 114 Ansprechperson: Mag. Kampus Ivanka Tel.: 03151 / 20 186 14 i.kampus@gnesaha.at",
       "contact": {
@@ -6514,7 +6562,7 @@
       "provider": "GO GNAS",
       "discoveryUrl": "https://www.gnas.gv.at/sites/freie-arbeitsstellen",
       "sourceJobId": "elektrotechniker-gesucht",
-      "checkedAt": "2026-11-29T13:23:59.517Z",
+      "checkedAt": "2026-11-30T15:27:24.162Z",
       "status": "active",
       "description": "Elektrotechniker gesucht Fa. Elektrotechnik Josef Kreiner Gnas 134 8342 Gnas Bewerbung an: buchhaltung@mediaplus-austria.com oder telefonisch : 0664 3811522 Stand: 25.11.2026",
       "contact": {
